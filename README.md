@@ -9,7 +9,7 @@ A personal finance dashboard that connects to your bank, pulls in your transacti
 ![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748?logo=prisma)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-CSS-38BDF8?logo=tailwindcss)
 
-**Live demo:** _add your Vercel link here once deployed_
+**Live demo:** [_live link](https://personal-finance-dashboard-alpha-ebon.vercel.app/dashboard)
 
 ---
 
