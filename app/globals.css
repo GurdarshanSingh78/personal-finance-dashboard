@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #EEF0E9;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 35px,
+    rgba(28, 35, 33, 0.035) 35px,
+    rgba(28, 35, 33, 0.035) 36px
+  );
+  color: #1C2321;
+}
+
+::selection {
+  background-color: #2B3A67;
+  color: #F8F9F4;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
